@@ -1,4 +1,4 @@
-# Lab 02: Building a Secure Two Tier Network on Azure
+# Building a Secure Two Tier Network on Azure
  
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
 
