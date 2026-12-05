@@ -1,10 +1,7 @@
 # Lab 02: Building a Secure Two Tier Network on Azure
  
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![Difficulty](https://img.shields.io/badge/Difficulty-Beginner-green)
-![Time](https://img.shields.io/badge/Time-60_min-blue)
-![Model](https://img.shields.io/badge/Model-IaaS-orange)
- 
+
 
  
 I built a classic Infrastructure as a Service (IaaS) two tier architecture on Azure. A virtual network is split into a public web tier and a private database tier. Network Security Groups (NSGs) control which traffic can reach each tier, and the database server has no public IP address, so it can't be reached directly from the internet.
