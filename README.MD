@@ -289,19 +289,8 @@ az network watcher test-ip-flow \
   --local 10.0.2.4:22 --remote 10.0.3.4:50000
 ```
  
-To review every rule that applies to the database NIC, combining subnet and NIC NSGs:
  
-```bash
-az network nic list-effective-nsg -g "rg-lab02-<yourname>" -n <vm-db-01-nic-name> -o table
-```
- 
-### Proof of completion
- 
-<!-- Replace these with your own screenshots -->
-| Successful ping from web tier | SSH successfully connected through terminal |
-|---|---|
-| ![Ping test](images/ping_test.png) | ![SSH session to vm-web-01](images/ssh_session.png) |
- 
+
 ---
  
 ## Security Review
